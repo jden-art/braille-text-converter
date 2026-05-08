@@ -1,0 +1,30 @@
+# ═══════════════════════════════════════════════════════════════
+# FILE: braille_reader/requirements.txt
+# Braille Reader - Python Dependencies
+# Cross-platform compatible (Windows 10 & Raspberry Pi OS)
+# ═══════════════════════════════════════════════════════════════
+
+# GUI Framework
+PyQt5>=5.15.0
+
+# Image Processing
+opencv-python>=4.5.0
+numpy>=1.21.0
+Pillow>=9.0.0
+
+# Text-to-Speech (Cross-platform)
+pyttsx3>=2.90
+
+# PDF Generation
+reportlab>=3.6.0
+fpdf2>=2.7.0
+
+# Terminal Colors (Cross-platform)
+colorama>=0.4.6
+
+# Utility
+python-dateutil>=2.8.0
+
+# ═══════════════════════════════════════════════════════════════
+# END OF FILE: braille_reader/requirements.txt
+# ═══════════════════════════════════════════════════════════════
